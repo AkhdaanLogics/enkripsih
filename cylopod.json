@@ -1,0 +1,9 @@
+{
+  "$schema": "https://ignition2026.tech/schema/cylopod.json",
+  "runtime": "nodejs",
+  "entrypoint": "index.js",
+  "port": 3000,
+  "healthcheck": "/",
+  "branch": "main",
+  "buildDir": "build"
+}
