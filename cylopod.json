@@ -3,7 +3,7 @@
   "runtime": "nodejs",
   "entrypoint": "index.js",
   "port": 3000,
-  "healthcheck": "/",
+  "healthcheck": "/health",
   "branch": "main",
   "buildDir": "build"
 }
