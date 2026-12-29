@@ -38,7 +38,9 @@ Cypher x Enkripsih - Pintar mengunci, tegas menjaga.
 
 | Method | Path | Keterangan |
 |--------|------|------------|
-| GET | / | Healthcheck layanan |
+| GET | / | Healthcheck layanan (status) |
+| GET | /health | Healthcheck eksplisit |
+| GET | /sensor | Data sensor terakhir |
 | POST | /sensor | Menerima data sensor (JSON) |
 
 ## Cara Build (Final Builder Lokal)

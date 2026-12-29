@@ -1,2 +1,27 @@
 node_modules/
 .env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Build / CI / lokal
+_uv.err
+_uv.out
+_playwright-cli/
+.taste-skill/
+.vercel/
+.agents/
+.claude/
+scripts/
+logs/
+
+# Database & secrets lokal
+backend/enkripsih.db
+backend/enkripsih.db.bak
+backend/enkripsih.db.key.*

@@ -5,7 +5,7 @@ let last = null;
 
 http.createServer((req, res) => {
   const send = (code, body) => { res.writeHead(code, { "Content-Type": "application/json" }); res.end(JSON.stringify(body)); };
-  if (req.method === "GET" && req.url === "/") return send(200, { status: "ok", service: "cylopod" });
+  if (req.method === "GET" && (req.url === "/" || req.url === "/health")) return send(200, { status: "ok", service: "cylopod" });
   if (req.method === "GET" && req.url === "/sensor") return send(200, { last });
   if (req.method === "POST" && req.url === "/sensor") {
     let raw = "";
